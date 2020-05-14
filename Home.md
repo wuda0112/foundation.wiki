@@ -1,1 +1,1 @@
-Welcome to the foundation wiki!
+中台项目，平时多积累，到真正做业务时才能有更好的基础设施。
