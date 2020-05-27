@@ -38,7 +38,7 @@ IntIdPidEntry dongguan = new IntIdPidEntry(9, 7, "东莞市");
 IntIdPidEntry hubei_province = new IntIdPidEntry(10, 1, "湖北省");
 IntIdPidEntry yunan_province = new IntIdPidEntry(11, 1, "云南省");
 ```
-我们只需要将这些数据add到给定的树中即可
+我们只需要将这些数据使用IdPidEntryTreeBuilder add到给定的Tree中即可
 ```
 List<IntIdPidEntry> elements = getElements();  // 上面的数据列表
 Tree<Integer, MyTreeElement> tree = new MappedTree<>();
