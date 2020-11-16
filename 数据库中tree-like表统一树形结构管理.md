@@ -25,19 +25,16 @@ COMMENT = '商品分类'
 * 改变节点的父级时，维护树的完整性，比如节点的depth（level）的维护
 * 等等
 
-既然在树形结构方面有这么多相同的操作，因此，是否可以统一管理tree-like表在树形结构方面的操作呢？答案是可以，以下我们从几个方面给出解决方案
+既然在树形结构方面有这么多相同的操作，因此，是否可以统一管理tree-like表在树形结构方面的操作呢？答案是可以，按照功能的不同，我们给出了以下几类解决方案
+* 统一维护tree-like数据库表
+* 统一为前端生成方便展示树形结构的JSON
+* 统一生成Tree数据结构，方便内存中的查找操作（比如查询祖先，后裔等等）
+* 为所有具有ID-parentID特点的数据提供工具类，因为这种类型的数据可以表示上下级关系，因此，只要数据有这种特点，都可以方便的通过工具方法操作树形结构相关的内容
 
-# TreeManager接口
+# 统一维护tree-like数据库表
+## TreeManager接口
 TreeManager接口用于定义tree-like相关表的增，删，改，查操作，接口定义如下（内容太多，因此只列出了创建节点的方法的定义）
 ```
-package com.wuda.foundation.commons;
-
-import com.wuda.foundation.lang.AlreadyExistsException;
-import com.wuda.foundation.lang.CreateMode;
-import com.wuda.foundation.lang.CreateResult;
-import com.wuda.foundation.lang.RelatedDataExists;
-
-import java.util.List;
 
 /**
  * 树形结构管理.
@@ -79,18 +76,6 @@ public interface TreeManager<C extends CreateTreeNode, U extends UpdateTreeNode,
 ## AbstractTreeManager
 抽象实现类用于完成共有的逻辑（类似JDBC模板代码的实现），定义如下
 ```
-package com.wuda.foundation.commons;
-
-import com.wuda.foundation.lang.AlreadyExistsException;
-import com.wuda.foundation.lang.Constant;
-import com.wuda.foundation.lang.CreateMode;
-import com.wuda.foundation.lang.CreateResult;
-import com.wuda.foundation.lang.RelatedDataExists;
-import com.wuda.foundation.lang.tree.IdPidEntryUtils;
-import org.apache.commons.lang3.StringUtils;
-
-import java.util.ArrayList;
-import java.util.List;
 
 /**
  * 通用树形管理的抽象实现类.
@@ -182,16 +167,11 @@ public class ItemCategoryManagerImpl extends AbstractTreeManager {
 } 
 ```
 
-# 为前端输出可展示成树形结构的JSON
+# 统一为前端生成方便展示树形结构的JSON
 每个公司的前端要求的格式可能不一样，这里我们提供一种可能的格式
 ## Treeable组件
 Treeable组件定义如下
 ```
-package com.wuda.foundation.lang.tree;
-
-import java.io.Serializable;
-import java.util.ArrayList;
-import java.util.List;
 
 /**
  * 可以展示树形结构的类.该类主要的用法就是方便把树形结构生成Json,
@@ -244,44 +224,7 @@ public class Treeable<T extends Comparable<T>, N extends IdPidEntry<T>> implemen
      */
     private List<Treeable<T, N>> children;
 
-    /**
-     * set node.
-     *
-     * @param node node
-     */
-    public void setNode(N node) {
-        this.node = node;
-    }
-
-    /**
-     * get node.
-     *
-     * @return node
-     */
-    public N getNode() {
-        return node;
-    }
-
-    /**
-     * add child.
-     *
-     * @param child child
-     */
-    public void addChild(Treeable<T, N> child) {
-        if (this.children == null) {
-            children = new ArrayList<>();
-        }
-        children.add(child);
-    }
-
-    /**
-     * get children.
-     *
-     * @return children
-     */
-    public List<Treeable<T, N>> getChildren() {
-        return children;
-    }
+    // 省略getter/setter等方法
 }
 
 ```
