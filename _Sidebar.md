@@ -1,4 +1,4 @@
-简介
+ [简介](https://github.com/wuda0112/foundation/blob/master/README.md)
 
 架构
 
