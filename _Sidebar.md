@@ -11,7 +11,7 @@
 
 基础工具
 
-- tree
+- [Tree](https://github.com/wuda0112/foundation/wiki/Tree)
 
 - [Tree-like 表统一管理](https://github.com/wuda0112/foundation/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E4%B8%ADTreelike%E8%A1%A8%E7%BB%9F%E4%B8%80%E6%A0%91%E5%BD%A2%E7%BB%93%E6%9E%84%E7%AE%A1%E7%90%86)
 - [snowflake ID生成器](https://github.com/wuda0112/foundation/blob/master/foundation-lang/src/main/java/com/wuda/foundation/lang/keygen/KeyGeneratorSnowflake.java)
