@@ -18,3 +18,6 @@
 
 # [Treeable](https://github.com/wuda0112/foundation/blob/master/foundation-lang/src/main/java/com/wuda/foundation/lang/tree/Treeable.java)
 用于把Tree输出为Json格式，以便UI展示树形结构
+
+# 树形结构的应用
+- [Menu](https://github.com/wuda0112/foundation/blob/master/foundation-core/src/main/java/com/wuda/foundation/core/commons/Menu.java)，菜单是一个树形结构，菜单中有分类，分类下有具体的menu item
