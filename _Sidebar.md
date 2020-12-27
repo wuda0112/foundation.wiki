@@ -3,6 +3,7 @@
 架构
 
 数据库设计
+- [数据库设计概览](https://github.com/wuda0112/foundation/wiki/DB-index)
 
 约定
 
