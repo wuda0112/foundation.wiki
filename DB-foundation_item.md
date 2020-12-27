@@ -1,4 +1,4 @@
-item_core
+# item_core
 |column name|definition|
 |---|---|
 |item_core_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -11,7 +11,7 @@ item_core
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-item_category
+# item_category
 |column name|definition|
 |---|---|
 |item_category_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT 'identifier'|
