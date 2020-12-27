@@ -1,4 +1,4 @@
-store_core
+# store_core
 |column name|definition|
 |---|---|
 |store_core_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -11,7 +11,7 @@ store_core
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-store_general
+# store_general
 |column name|definition|
 |---|---|
 |store_general_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|

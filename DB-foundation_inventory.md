@@ -1,4 +1,4 @@
-warehouse
+# warehouse
 |column name|definition|
 |---|---|
 |warehouse_id|BIGINT UNSIGNED NOT NULL|
@@ -12,7 +12,7 @@ warehouse
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-sku
+# sku
 |column name|definition|
 |---|---|
 |sku_id|BIGINT UNSIGNED NOT NULL|
@@ -26,7 +26,7 @@ sku
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-sku_quantity
+# sku_quantity
 |column name|definition|
 |---|---|
 |sku_id|BIGINT UNSIGNED NOT NULL|

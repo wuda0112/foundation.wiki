@@ -27,7 +27,7 @@
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-item_variation
+# item_variation
 |column name|definition|
 |---|---|
 |item_variation_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -40,7 +40,7 @@ item_variation
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-item_price
+# item_price
 |column name|definition|
 |---|---|
 |item_price_id|BIGINT UNSIGNED NOT NULL COMMENT '主键'|
@@ -54,7 +54,7 @@ item_price
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-item_description
+# item_description
 |column name|definition|
 |---|---|
 |item_description_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -67,7 +67,7 @@ item_description
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-item_general
+# item_general
 |column name|definition|
 |---|---|
 |item_general_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -79,7 +79,7 @@ item_general
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-item_belongs_to_group
+# item_belongs_to_group
 |column name|definition|
 |---|---|
 |id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|

@@ -1,4 +1,4 @@
-order
+# order
 |column name|definition|
 |---|---|
 |order_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -11,7 +11,7 @@ order
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-order_item
+# order_item
 |column name|definition|
 |---|---|
 |id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -20,7 +20,7 @@ order_item
 |item_variation_id|BIGINT UNSIGNED NOT NULL COMMENT '商品规格的ID'|
 |quantity|INT UNSIGNED NOT NULL COMMENT '数量，对于卖家是卖出数量，对于买家是购买数量'|
 
-order_item_snapshot
+# order_item_snapshot
 |column name|definition|
 |---|---|
 |id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|

@@ -1,4 +1,4 @@
-phone
+# phone
 |column name|definition|
 |---|---|
 |phone_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -11,7 +11,7 @@ phone
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-email
+# email
 |column name|definition|
 |---|---|
 |email_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -23,7 +23,7 @@ email
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-administrative_unit
+# administrative_unit
 |column name|definition|
 |---|---|
 |administrative_unit_id|SMALLINT UNSIGNED NOT NULL COMMENT '必须显示指定，如果用自增，会导致parent_id找不到正确的父级'|
@@ -39,7 +39,7 @@ administrative_unit
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-property_key
+# property_key
 |column name|definition|
 |---|---|
 |property_key_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -53,7 +53,7 @@ property_key
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-property_value
+# property_value
 |column name|definition|
 |---|---|
 |property_value_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -65,7 +65,7 @@ property_value
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-flow_history
+# flow_history
 |column name|definition|
 |---|---|
 |flow_history_id|BIGINT UNSIGNED NOT NULL|
@@ -80,7 +80,7 @@ flow_history
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-variable
+# variable
 |column name|definition|
 |---|---|
 |variable_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -96,7 +96,7 @@ variable
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-task
+# task
 |column name|definition|
 |---|---|
 |task_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -107,7 +107,7 @@ task
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-task_log
+# task_log
 |column name|definition|
 |---|---|
 |task_log_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -120,7 +120,7 @@ task_log
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-task_phase
+# task_phase
 |column name|definition|
 |---|---|
 |task_phase_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -134,7 +134,7 @@ task_phase
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-property_key_definition
+# property_key_definition
 |column name|definition|
 |---|---|
 |property_definition_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -147,7 +147,7 @@ property_key_definition
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-property_mount
+# property_mount
 |column name|definition|
 |---|---|
 |id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -158,7 +158,7 @@ property_mount
 |create_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-menu_item_core
+# menu_item_core
 |column name|definition|
 |---|---|
 |menu_item_core_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -171,7 +171,7 @@ menu_item_core
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-menu_item_category
+# menu_item_category
 |column name|definition|
 |---|---|
 |menu_item_category_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT 'identifier'|
@@ -187,7 +187,7 @@ menu_item_category
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-menu_item_belongs_to_category
+# menu_item_belongs_to_category
 |column name|definition|
 |---|---|
 |id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -199,7 +199,7 @@ menu_item_belongs_to_category
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-menu_core
+# menu_core
 |column name|definition|
 |---|---|
 |menu_core_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|

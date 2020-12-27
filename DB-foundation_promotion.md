@@ -1,4 +1,4 @@
-promotion_basic
+# promotion_basic
 |column name|definition|
 |---|---|
 |promotion_id|BIGINT UNSIGNED NOT NULL|
@@ -14,7 +14,7 @@ promotion_basic
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-groupon
+# groupon
 |column name|definition|
 |---|---|
 |promotion_id|BIGINT UNSIGNED NOT NULL COMMENT 'promotion id'|
@@ -25,7 +25,7 @@ groupon
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-money_off
+# money_off
 |column name|definition|
 |---|---|
 |promotion_id|BIGINT UNSIGNED NOT NULL COMMENT 'fk promotion id'|

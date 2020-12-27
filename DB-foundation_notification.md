@@ -1,4 +1,4 @@
-notification_template
+# notification_template
 |column name|definition|
 |---|---|
 |notification_template_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -11,7 +11,7 @@ notification_template
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-notification_send_method
+# notification_send_method
 |column name|definition|
 |---|---|
 |notification_send_method_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -23,7 +23,7 @@ notification_send_method
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-notification_category
+# notification_category
 |column name|definition|
 |---|---|
 |notification_category_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '与group_id相等，因为分类是一个组'|
@@ -38,7 +38,7 @@ notification_category
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-notification_definition_core
+# notification_definition_core
 |column name|definition|
 |---|---|
 |notification_difinition_core_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -51,7 +51,7 @@ notification_definition_core
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-notification_definition_send_method
+# notification_definition_send_method
 |column name|definition|
 |---|---|
 |notification_definition_send_method_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -64,7 +64,7 @@ notification_definition_send_method
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-notification_definition_content
+# notification_definition_content
 |column name|definition|
 |---|---|
 |notification_definition_content_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -78,7 +78,7 @@ notification_definition_content
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-notification_instance_content
+# notification_instance_content
 |column name|definition|
 |---|---|
 |notification_instance_content_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -94,7 +94,7 @@ notification_instance_content
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-notification_instance_trace
+# notification_instance_trace
 |column name|definition|
 |---|---|
 |notification_instance_trace_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -109,7 +109,7 @@ notification_instance_trace
 |last_modify_user_id|BIGINT NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-notification_instance_send_history
+# notification_instance_send_history
 |column name|definition|
 |---|---|
 |notification_instance_send_history_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -121,7 +121,7 @@ notification_instance_send_history
 |receiver_identifier|BIGINT UNSIGNED NOT NULL COMMENT '接收者唯一标记符'|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-notification_definition_observer
+# notification_definition_observer
 |column name|definition|
 |---|---|
 |notification_definition_observer_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '表的主键'|
@@ -135,7 +135,7 @@ notification_definition_observer
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-notification_definition_observerr_expand_snapshot
+# notification_definition_observerr_expand_snapshot
 |column name|definition|
 |---|---|
 |notification_definition_observer_expand_snapshot_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '表的主键'|
@@ -149,7 +149,7 @@ notification_definition_observerr_expand_snapshot
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-notification_difinition_group_relation
+# notification_difinition_group_relation
 |column name|definition|
 |---|---|
 |id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|

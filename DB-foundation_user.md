@@ -1,4 +1,4 @@
-user_core
+# user_core
 |column name|definition|
 |---|---|
 |user_core_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -11,7 +11,7 @@ user_core
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-individual_user_general
+# individual_user_general
 |column name|definition|
 |---|---|
 |individual_user_general_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -25,7 +25,7 @@ individual_user_general
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-user_account
+# user_account
 |column name|definition|
 |---|---|
 |user_account_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -39,7 +39,7 @@ user_account
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-user_phone
+# user_phone
 |column name|definition|
 |---|---|
 |id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -54,7 +54,7 @@ user_phone
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-user_email
+# user_email
 |column name|definition|
 |---|---|
 |id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -69,7 +69,7 @@ user_email
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-user_belongs_to_group_core
+# user_belongs_to_group_core
 |column name|definition|
 |---|---|
 |user_belongs_to_group_core_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -83,7 +83,7 @@ user_belongs_to_group_core
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-user_belongs_to_group_general
+# user_belongs_to_group_general
 |column name|definition|
 |---|---|
 |user_belongs_to_group_general_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -95,7 +95,7 @@ user_belongs_to_group_general
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-user_belongs_to_group_role
+# user_belongs_to_group_role
 |column name|definition|
 |---|---|
 |user_belongs_to_group_role_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|

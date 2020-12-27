@@ -1,4 +1,4 @@
-permission_category
+# permission_category
 |column name|definition|
 |---|---|
 |permission_category_id|BIGINT UNSIGNED NOT NULL|
@@ -11,7 +11,7 @@ permission_category
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-permission_target
+# permission_target
 |column name|definition|
 |---|---|
 |permission_target_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -27,7 +27,7 @@ permission_target
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-permission_assignment
+# permission_assignment
 |column name|definition|
 |---|---|
 |id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -42,7 +42,7 @@ permission_assignment
 |create_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-permission_action
+# permission_action
 |column name|definition|
 |---|---|
 |permission_action_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
@@ -57,7 +57,7 @@ permission_action
 |last_modify_user_id|BIGINT UNSIGNED NOT NULL|
 |is_deleted|BIGINT UNSIGNED NOT NULL DEFAULT 0|
 
-permission_role
+# permission_role
 |column name|definition|
 |---|---|
 |permission_role_id|BIGINT UNSIGNED NOT NULL AUTO_INCREMENT|
