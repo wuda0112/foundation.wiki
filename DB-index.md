@@ -1,0 +1,10 @@
+Schemas
+- [foundation_item]()
+- [foundation_store]()
+- [foundation_inventory]()
+- [foundation_user]()
+- [foundation_promotion]()
+- [foundation_commons]()
+- [foundation_security]()
+- [foundation_notification]()
+- [foundation_order]()
