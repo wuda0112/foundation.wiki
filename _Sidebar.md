@@ -22,5 +22,5 @@ Property模块
 权限模块
 
 - [权限体系概览](https://github.com/wuda0112/foundation/wiki/%E6%9D%83%E9%99%90%E4%BD%93%E7%B3%BB%E6%A6%82%E8%A7%88)
-- 角色的菜单权限
+- [角色的菜单权限](https://github.com/wuda0112/foundation/wiki/%E8%A7%92%E8%89%B2%E7%9A%84%E8%8F%9C%E5%8D%95%E6%9D%83%E9%99%90)
 
