@@ -18,9 +18,10 @@
 - [snowflake ID生成器](https://github.com/wuda0112/foundation/blob/master/foundation-lang/src/main/java/com/wuda/foundation/lang/keygen/KeyGeneratorSnowflake.java)
 
 DataType模块
+- [概述](https://github.com/wuda0112/foundation/wiki/%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B%E6%A6%82%E8%BF%B0)
 
 Property模块
-- [概览](https://github.com/wuda0112/foundation/wiki/Property%E6%A6%82%E8%A7%88)
+- [概述](https://github.com/wuda0112/foundation/wiki/Property%E6%A6%82%E8%A7%88)
 
 权限模块
 
