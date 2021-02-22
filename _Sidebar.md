@@ -8,7 +8,7 @@
 约定
 
 - [接口与实现类之间的Abstract实现类](https://github.com/wuda0112/foundation/wiki/%E5%AE%9A%E4%B9%89%E6%8E%A5%E5%8F%A3%E5%90%8E%EF%BC%8C%E5%9C%A8%E6%8E%A5%E5%8F%A3%E4%B8%8E%E5%AE%9E%E7%8E%B0%E7%B1%BB%E4%B9%8B%E9%97%B4%E5%8A%A0%E4%B8%80%E5%B1%82Abstract%E5%AE%9E%E7%8E%B0%E7%B1%BB)
-- Identifier体系
+- [Identifier体系](https://github.com/wuda0112/foundation/wiki/Identify%E4%BD%93%E7%B3%BB)
 
 基础工具
 
